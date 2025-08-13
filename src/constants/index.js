@@ -107,7 +107,7 @@ const techStackImgs = [
     imgPath: "/images/logos/three.png",
   },
   {
-    name: "Project Manager",
+    name: "Git",
     imgPath: "/images/logos/git.svg",
   },
 ];
@@ -251,19 +251,29 @@ const socialImgs = [
   {
     name: "insta",
     imgPath: "/images/insta.png",
+    link: "https://instagram.com",
   },
   {
-    name: "fb",
-    imgPath: "/images/fb.png",
+    name: "git",
+    imgPath: "/images/github.png",
+    link: "https://github.com",
   },
   {
     name: "x",
     imgPath: "/images/x.png",
+    link: "https://x.com",
   },
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    link: "https://linkedin.com",
   },
+];
+export const footerLinks = [
+  { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
+  { name: "Services", path: "/services" },
+  { name: "Contact", path: "/contact" },
 ];
 
 export {
